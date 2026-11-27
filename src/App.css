@@ -1,0 +1,485 @@
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px;
+}
+
+h1 {
+  color: #16a34a;
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+h2 {
+  color: #374151;
+  font-size: 24px;
+}
+
+p {
+  color: #6b7280;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+}
+
+.card h3 {
+  color: #374151;
+  font-size: 18px;
+}
+
+.card p {
+  color: #16a34a;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+@media (max-width: 650px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+.formulario {
+  background-color: white;
+  padding: 25px;
+  margin-top: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+}
+
+.formulario form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.formulario label {
+  font-weight: bold;
+  color: #374151;
+}
+
+.formulario input,
+.formulario select {
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.formulario button {
+  background-color: #16a34a;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.formulario button:hover {
+  background-color: #15803d;
+}
+
+
+.lista-despesas {
+  background-color: white;
+  padding: 25px;
+  margin-top: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+}
+
+.lista-despesas ul {
+  list-style: none;
+  padding: 0;
+}
+
+.lista-despesas li {
+  padding: 15px;
+  margin-bottom: 10px;
+  background-color: #f3f4f6;
+  border-radius: 8px;
+  border-left: 4px solid #16a34a;
+}
+
+
+
+.lista-despesas li {
+  display: grid;
+  grid-template-columns: 1fr 120px auto;
+  align-items: center;
+  gap: 12px;
+}
+
+
+.despesa-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.despesa-info strong {
+  color: #1f2937;
+  font-size: 16px;
+}
+
+.despesa-info span {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.despesa-valor {
+  color: #16a34a;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+
+.btn-excluir {
+  background-color: #dc2626;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn-excluir:hover {
+  background-color: #b91c1c;
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.formulario input,
+.formulario select,
+.formulario button {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Metas financeiras */
+
+.lista-metas {
+  background-color: #ffffff;
+  padding: 25px;
+  margin-top: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+}
+
+.meta-card {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 15px;
+}
+
+.meta-card h3 {
+  color: #1e293b;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.meta-card p {
+  color: #475569;
+  font-size: 16px;
+  line-height: 1.5;
+  margin: 10px 0;
+}
+
+.barra-progresso {
+  width: 100%;
+  height: 15px;
+  background-color: #e2e8f0;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 20px;
+}
+
+.barra-preenchimento {
+  height: 100%;
+  background-color: #22c55e;
+  border-radius: 10px;
+  transition: width 0.3s ease;
+}
+
+.meta-card .meta-concluida {
+  color: #15803d;
+  font-weight: bold;
+  background-color: #dcfce7;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.meta-card .btn-excluir {
+  display: block;
+  margin-top: 15px;
+  margin-left: auto;
+  font-size: 14px;
+  padding: 10px 15px;
+}
+
+.adicionar-economia {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.adicionar-economia label {
+  font-size: 15px;
+  font-weight: bold;
+  color: #334155;
+}
+
+.adicionar-economia input {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background-color: #ffffff;
+}
+
+.btn-adicionar-economia {
+  width: 100%;
+  padding: 12px;
+  background-color: #16a34a;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn-adicionar-economia:hover {
+  background-color: #15803d;
+}
+
+/* Alertas financeiros */
+
+.alertas-financeiros {
+  background-color: #ffffff;
+  padding: 25px;
+  margin-top: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+}
+
+.alertas-financeiros h2 {
+  color: #1e293b;
+  margin-bottom: 15px;
+}
+
+.alertas-financeiros p {
+  color: #475569;
+  font-size: 16px;
+}
+
+.alerta-sucesso,
+.alerta-atencao,
+.alerta-perigo {
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 15px;
+  font-weight: bold;
+  line-height: 1.5;
+}
+
+.alerta-sucesso {
+  background-color: #dcfce7;
+  color: #15803d;
+  border-left: 4px solid #22c55e;
+}
+
+.alerta-atencao {
+  background-color: #fef3c7;
+  color: #92400e;
+  border-left: 4px solid #f59e0b;
+}
+
+.alerta-perigo {
+  background-color: #fee2e2;
+  color: #b91c1c;
+  border-left: 4px solid #ef4444;
+}
+
+/* Gráfico de despesas */
+
+.grafico-despesas {
+  background-color: #ffffff;
+  padding: 25px;
+  margin-top: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+}
+
+.grafico-despesas h2 {
+  color: #1e293b;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.grafico-despesas p {
+  color: #64748b;
+  text-align: center;
+}
+
+/* Resumo das categorias */
+
+.resumo-categorias {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.resumo-categoria {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background-color: #f1f5f9;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.cor-categoria {
+  width: 14px;
+  height: 14px;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.resumo-categoria strong {
+  margin-left: auto;
+  color: #1e293b;
+  font-size: 16px;
+}
+
+.total-categorias {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+  padding: 18px;
+  background-color: #dcfce7;
+  border-radius: 8px;
+  color: #15803d;
+  font-weight: bold;
+}
+
+.total-categorias strong {
+  font-size: 20px;
+}
+
+/* Dicas de educação financeira */
+
+.dicas-financeiras {
+  background-color: #ffffff;
+  padding: 25px;
+  margin-top: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+}
+
+.dicas-financeiras h2 {
+  color: #1e293b;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.dicas-financeiras p {
+  color: #475569;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.dicas-financeiras p:last-child {
+  background-color: #eff6ff;
+  color: #1d4ed8;
+  padding: 15px;
+  border-radius: 8px;
+  border-left: 4px solid #3b82f6;
+  font-weight: bold;
+}
+
+/* Responsividade da lista de despesas */
+
+@media (max-width: 600px) {
+  .lista-despesas li {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .despesa-info {
+    width: 100%;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .despesa-valor {
+    margin: 0;
+  }
+
+  .lista-despesas .btn-excluir {
+    margin-left: auto;
+  }
+}
+
+/* Responsividade do resumo de despesas */
+
+@media (max-width: 400px) {
+  .total-categorias {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .resumo-categoria {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .resumo-categoria strong {
+    width: 100%;
+    margin-left: 0;
+  }
+}
+
+.card p.saldo-positivo {
+  color: #16a34a;
+}
+
+.card p.saldo-negativo {
+  color: #dc2626;
+}
